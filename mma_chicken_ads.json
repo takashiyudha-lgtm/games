@@ -7,9 +7,9 @@
     "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
     "rewarded_id": "ca-app-pub-3940256099942544/5224354917"
   },
-  "rules": {
+ "rules": {
     "show_app_open_on_start": true,
-    "show_banner_in_gym": true,
+    "show_banner_in_gym": false,
     "hide_banner_in_fight": true,
     "interstitial_every_n_fights": 2,
     "interstitial_cooldown_sec": 120,
