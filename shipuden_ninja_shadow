@@ -5,7 +5,7 @@
   "interstitial_id": "ca-app-pub-6658570461438784/2721678785",
   "is_interstitial_enabled": true,
   "interval_click": 4,
-  "cooldown_seconds": 600,
+  "cooldown_seconds": 120,
   "native_id": "ca-app-pub-6658570461438784/8600516412",
   "is_native_enabled": true,
   "native_interval": 5,
@@ -19,7 +19,7 @@
     "is_enabled": true,
     "ad_unit_id": "ca-app-pub-6658570461438784/2721678785",
     "interval_click": 4,
-    "cooldown_seconds": 600
+    "cooldown_seconds": 120
   },
   "native": {
     "is_enabled": true,
