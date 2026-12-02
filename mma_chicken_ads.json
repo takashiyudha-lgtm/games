@@ -1,5 +1,5 @@
 {
-  "ads_enabled": false,
+  "ads_enabled": true,
   "use_test_ids": true,
   "admob": {
     "app_id": "ca-app-pub-6658570461438784~1629046824",
