@@ -1,7 +1,8 @@
 {
-  "ads_enabled": true,
+  "ads_enabled": false,
   "use_test_ids": true,
   "admob": {
+    "app_id": "ca-app-pub-6658570461438784~1629046824",
     "app_open_id": "ca-app-pub-3940256099942544/9257395921",
     "banner_id": "ca-app-pub-3940256099942544/6300978111",
     "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
@@ -18,75 +19,9 @@
   "house_ad": {
     "enabled": true,
     "title": "Ultimate Football 2026",
-    "subtitle": "Game Bola 3D Offline Terlaris - Main Gratis!",
-    "cta_text": "MAIN SEKARANG",
+    "subtitle": "Top Offline 3D Football Game - Play Free!",
+    "cta_text": "PLAY NOW",
     "package_id": "com.banadev.wallpaper.forest",
     "accent_hex": "#00C853"
-  },
-  "crosslink_apps": [
-    {
-      "title": "Ultimate Football 2026",
-      "tagline": "Liga Sepak Bola Offline & Turnamen Dunia 2026!",
-      "package_id": "com.banadev.wallpaper.forest",
-      "badge": "FEATURED #1"
-    },
-    {
-      "title": "Pro Football League 2027",
-      "tagline": "Aksi Sepak Bola Pro Offline Tanpa Kuota",
-      "package_id": "com.banadev.nobi.two",
-      "badge": "HOT"
-    },
-    {
-      "title": "Pro Ninja Shadow 2027",
-      "tagline": "Pertarungan Ninja Retro 2D Offline Seru",
-      "package_id": "com.banadev.ninjabrawl",
-      "badge": "ACTION"
-    },
-    {
-      "title": "Block Smash Puzzle",
-      "tagline": "Asah Otak Santai & Kombo Ledakan Blok",
-      "package_id": "com.banadev.brokenscreen",
-      "badge": "PUZZLE"
-    },
-    {
-      "title": "PDF Reader & All Doc Viewer",
-      "tagline": "Baca Semua Dokumen PDF, Word & Excel Cepat",
-      "package_id": "com.nobita.document",
-      "badge": "POPULAR"
-    },
-    {
-      "title": "MintScope Coin ID",
-      "tagline": "Identifikasi Koin Langka & Nilai Koleksi",
-      "package_id": "com.banadev.amber.orbit",
-      "badge": "TOP"
-    },
-    {
-      "title": "Nature AI Wallpaper 4K",
-      "tagline": "Wallpaper Alam 4K & Efek Paralaks Hidup",
-      "package_id": "com.banadev.nature.app.wallpaper",
-      "badge": "4K"
-    },
-    {
-      "title": "OBD2 Code Guide",
-      "tagline": "Panduan Lengkap Kode Error Mesin Mobil",
-      "package_id": "com.banadev.tiktok.neoncraft",
-      "badge": "AUTO"
-    },
-    {
-      "title": "Cute Kitten Wallpaper 4K",
-      "tagline": "Koleksi Wallpaper Kucing Lucu HD Terbaru",
-      "package_id": "com.banadev.wallpaper.cutekitten",
-      "badge": "CUTE"
-    },
-    {
-      "title": "DocFlow PDF Scanner",
-      "tagline": "Scan Dokumen & Konversi PDF Instan",
-      "package_id": "com.banadev.studio.docflow",
-      "badge": "TOOL"
-    }
-  ],
-  "links": {
-    "privacy_policy_url": "https://sites.google.com/view/banadev-privacy-policy",
-    "developer_store_url": "https://play.google.com/store/apps/dev?id=banadev"
   }
 }
