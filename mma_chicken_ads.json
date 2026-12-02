@@ -17,10 +17,10 @@
   },
   "house_ad": {
     "enabled": true,
-    "title": "Pro Ninja Shadow 2027",
-    "subtitle": "Aksi Ninja Retro 2D Offline - Gratis!",
+    "title": "Ultimate Football 2026",
+    "subtitle": "Ultimate Football 2026 Offline - Gratis!",
     "cta_text": "MAIN SEKARANG",
-    "package_id": "com.banadev.ninjabrawl",
+    "package_id": "com.banadev.wallpaper.forest",
     "accent_hex": "#E53935"
   },
   "crosslink_apps": [
@@ -28,6 +28,12 @@
       "title": "Pro Ninja Shadow 2027",
       "tagline": "Pertarungan Ninja Offline Seru",
       "package_id": "com.banadev.ninjabrawl",
+      "badge": "HOT"
+    },
+    {
+      "title": "Ultimate Football 2026",
+      "tagline": "Ultimate Football 2026 Offline - Gratis!",
+      "package_id": "com.banadev.wallpaper.forest",
       "badge": "HOT"
     },
     {
