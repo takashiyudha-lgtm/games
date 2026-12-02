@@ -3,10 +3,10 @@
   "use_test_ids": true,
   "admob": {
     "app_id": "ca-app-pub-6658570461438784~1629046824",
-    "app_open_id": "ca-app-pub-3940256099942544/9257395921",
-    "banner_id": "ca-app-pub-3940256099942544/6300978111",
-    "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
-    "rewarded_id": "ca-app-pub-3940256099942544/5224354917"
+    "app_open_id": "ca-app-pub-6658570461438784/2087698470",
+    "banner_id": "ca-app-pub-6658570461438784/7349039101",
+    "interstitial_id": "ca-app-pub-6658570461438784/8002883488",
+    "rewarded_id": "ca-app-pub-6658570461438784/6645569789"
   },
   "rules": {
     "show_app_open_on_start": true,
